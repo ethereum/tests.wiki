@@ -39,12 +39,12 @@ It is generally expected that the test implementer will read `env`, `exec` and `
 ### Sections
 
 The `env` section:
-* `currentCoinbase` The current block's coinbase address, to be returned by the `COINBASE` instruction.
-* `currentDifficulty` The current block's difficulty, to be returned by the `DIFFICULTY` instruction.
-* `currentGasLimit` The current block's gas limit.
-* `currentNumber` The current block's number.
-* `currentTimestamp` The current block's timestamp.
-* `previousHash` The previous block's hash.
+* `currentCoinbase`: The current block's coinbase address, to be returned by the `COINBASE` instruction.
+* `currentDifficulty`: The current block's difficulty, to be returned by the `DIFFICULTY` instruction.
+* `currentGasLimit`: The current block's gas limit.
+* `currentNumber`: The current block's number.
+* `currentTimestamp`: The current block's timestamp.
+* `previousHash`: The previous block's hash.
 
 The `exec` section:
 * `address`: The address of the account under which the code is executing, to be returned by the `ADDRESS` instruction.
@@ -61,7 +61,11 @@ The `pre` and `post` sections each have the same format of a mapping between add
 * `code`: The body code of the account, given as an array of byte values.
 * `storage`: The account's storage, given as a mapping of addresses to values.
 
-
+The `callcreates` section details each `CALL` or `CREATE` instruction that has been executed. It is an array of maps with keys:
+* `data`: An array of bytes specifying the data with which the `CALL` or `CREATE` operation was made. In the case of `CREATE`, this would be the (initialisation) code.
+* `destination`: The receipt address to which the `CALL` was made, or the null address (`"0000..."`) if the corresponding operation was `CREATE`.
+* `gasLimit`: The amount of gas with which the operation was made.
+* `value`: The value or endowment with which the operation was made.
 
 Finally, there are two simple keys, `gas` and `output`:
 * `gas`: The amount of gas remaining after execution.
