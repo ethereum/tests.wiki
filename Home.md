@@ -10,6 +10,31 @@ Since these tests are meant only as a basic test of VM operation, the `CALL` and
 
 It is generally expected that the test implementer will read `env`, `exec` and `pre` then check their results against `gas`, `out`, `post` and `callcreates`.
 
+### Basic structure
+
+```
+{
+   "test name 1": {
+       "env": { ... },
+       "pre": { ... },
+       "exec": { ... },
+       "gas": { ... },
+       "out": { ... },
+       "post": { ... },
+       "callcreates": { ... }
+   },
+   "test name 2": {
+       "env": { ... },
+       "pre": { ... },
+       "exec": { ... },
+       "gas": { ... },
+       "out": { ... },
+       "post": { ... },
+       "callcreates": { ... }
+   },
+   ...
+}
+
 ### Sections
 
 The `env` section:
