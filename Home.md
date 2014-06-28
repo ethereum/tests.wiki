@@ -51,22 +51,34 @@ The `exec` section:
 * `origin`: The address of the execution's origin, to be returned by the `ORIGIN` instruction.
 * `caller`: The address of the execution's caller, to be returned by the `CALLER` instruction.
 * `value`: The value of the call (or the endowment of the create), to be returned by the `CALLVALUE` instruction.
-* `data`: The input data passed to the execution, as used by the `CALLDATA`... instructions. Given as an array of byte values.
+* `data`: The input data passed to the execution, as used by the `CALLDATA`... instructions. Given as an array of byte values. See $DATA_ARRAY.
 * `gasPrice`: The price of gas for the transaction, as used by the `GASPRICE` instruction.
 * `gas`: The total amount of gas available for the execution, as would be returned by the `GAS` instruction were it be executed first.
 
 The `pre` and `post` sections each have the same format of a mapping between addresses and accounts. Each account has the format:
 * `balance`: The balance of the account.
 * `nonce`: The nonce of the account.
-* `code`: The body code of the account, given as an array of byte values.
-* `storage`: The account's storage, given as a mapping of addresses to values.
+* `code`: The body code of the account, given as an array of byte values. See $DATA_ARRAY.
+* `storage`: The account's storage, given as a mapping of addresses to values. For values used $DATA_ARRAY.
 
 The `callcreates` section details each `CALL` or `CREATE` instruction that has been executed. It is an array of maps with keys:
-* `data`: An array of bytes specifying the data with which the `CALL` or `CREATE` operation was made. In the case of `CREATE`, this would be the (initialisation) code.
+* `data`: An array of bytes specifying the data with which the `CALL` or `CREATE` operation was made. In the case of `CREATE`, this would be the (initialisation) code. See $DATA_ARRAY.
 * `destination`: The receipt address to which the `CALL` was made, or the null address (`"0000..."`) if the corresponding operation was `CREATE`.
 * `gasLimit`: The amount of gas with which the operation was made.
 * `value`: The value or endowment with which the operation was made.
 
 Finally, there are two simple keys, `gas` and `output`:
 * `gas`: The amount of gas remaining after execution.
-* `output`: The data, given as an array of bytes, returned from the execution (using the `RETURN` instruction).
+* `output`: The data, given as an array of bytes, returned from the execution (using the `RETURN` instruction). See $DATA_ARRAY.
+
+**$DATA_ARRAY** - type that intended to contain raw byte data   
+  and for convenient of the users is populated with three   
+  types of numbers, all of them should be converted and   
+  concatenated to a byte array for VM execution.   
+  The types are:    
+  1.  number - (unsigned 64bit)   
+  2.  "longnumber" - (any long number)   
+  3.  "0xhex_num"  - (hex format number)   
+
+
+   e.g: ```[1, 2, 10000, "0xabc345dFF", "199999999999999999999999999999999999999"]```			 
