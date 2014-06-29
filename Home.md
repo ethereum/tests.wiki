@@ -59,7 +59,7 @@ The `pre` and `post` sections each have the same format of a mapping between add
 * `balance`: The balance of the account.
 * `nonce`: The nonce of the account.
 * `code`: The body code of the account, given as an array of byte values. See $DATA_ARRAY.
-* `storage`: The account's storage, given as a mapping of keys to values. For key used notion of string a digital or hex number e.g: `"1200"` or `"0x04B0"` For values used $DATA_ARRAY.
+* `storage`: The account's storage, given as a mapping of keys to values. For key used notion of string as digital or hex number e.g: `"1200"` or `"0x04B0"` For values used $DATA_ARRAY.
 
 The `callcreates` section details each `CALL` or `CREATE` instruction that has been executed. It is an array of maps with keys:
 * `data`: An array of bytes specifying the data with which the `CALL` or `CREATE` operation was made. In the case of `CREATE`, this would be the (initialisation) code. See $DATA_ARRAY.
