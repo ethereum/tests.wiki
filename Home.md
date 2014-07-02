@@ -52,6 +52,7 @@ The `exec` section:
 * `caller`: The address of the execution's caller, to be returned by the `CALLER` instruction.
 * `value`: The value of the call (or the endowment of the create), to be returned by the `CALLVALUE` instruction.
 * `data`: The input data passed to the execution, as used by the `CALLDATA`... instructions. Given as an array of byte values. See $DATA_ARRAY.
+* `code`: The actual that should be executed on the VM (not the one stored in the state(address)) . See $DATA_ARRAY.
 * `gasPrice`: The price of gas for the transaction, as used by the `GASPRICE` instruction.
 * `gas`: The total amount of gas available for the execution, as would be returned by the `GAS` instruction were it be executed first.
 
