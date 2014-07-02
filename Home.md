@@ -71,7 +71,8 @@ Finally, there are two simple keys, `gas` and `output`:
 * `gas`: The amount of gas remaining after execution.
 * `output`: The data, given as an array of bytes, returned from the execution (using the `RETURN` instruction). See $DATA_ARRAY.
 
-**$DATA_ARRAY** - type that intended to contain raw byte data   
+## misc.
+ **$DATA_ARRAY** - type that intended to contain raw byte data   
   and for convenient of the users is populated with three   
   types of numbers, all of them should be converted and   
   concatenated to a byte array for VM execution.   
