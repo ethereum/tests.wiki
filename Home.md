@@ -8,7 +8,7 @@ The gas remaining (`gas`), the log entries (`logs`) as well as any output return
 
 Since these tests are meant only as a basic test of VM operation, the `CALL` and `CREATE` instructions are not actually executed. To provide the possibility of testing to guarantee they were actually run at all, a separate portion `callcreates` details each `CALL` or `CREATE` operation in the order they would have been executed. Furthermore, gas required is simply that of the VM execution: the gas cost for transaction processing is excluded.
 
-It is generally expected that the test implementer will read `env`, `exec` and `pre` then check their results against `gas`, `out`, `post` and `callcreates`.
+It is generally expected that the test implementer will read `env`, `exec` and `pre` then check their results against `gas`, `out`, `post` and `callcreates`. If an exception is expected, then the `gas`,  `logs`, `out`, `post` and `callcreates` will be missing in the test. Since the reverting of the state is not part of the VM tests.
 
 ### Basic structure
 
