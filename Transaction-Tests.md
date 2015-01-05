@@ -1,6 +1,6 @@
 ##Transaction Test
 
-Describes a complete transaction and it's rlp representation using the .json file 
+Describes a complete transaction and it's rlp representation using the .json file. 
 The client should check whether the transaction is valid, has the correct sender and corresponds to the given rlp.
 If it is an invalid transaction, the transaction and the sender object will be missing.
 
