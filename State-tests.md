@@ -1,4 +1,4 @@
-## state test
+## State tests
 
 Found in `/StateTest`, the state tests aim is to test the basic workings of the state in isolation.
 
