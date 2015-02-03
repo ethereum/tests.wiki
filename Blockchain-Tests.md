@@ -12,4 +12,4 @@ Blockchain tests are found int `/BlochchainTests`  The Goal for the these test i
 `blockchain` A sequencial list of blocks.
 
 # Generating
-`blockchain` done by installing [edt](https://github.com/wanderer/edt) and running `bcm export -c`
+getting the blocks for `blockchain` was by installing [edt](https://github.com/wanderer/edt) and running `bcm export -c` which will dump cpp-ethereum's current blockchain.
