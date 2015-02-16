@@ -1,6 +1,6 @@
 ## Block tests
 
-Found in `/BlockTest`, the block tests aim is to test the basic veriffication of a block in isolation.
+Found in `/BlockTest`, the block tests aim is to test the basic verification of a block in isolation.
 
 It is based around the notion of executing a single block, described by the `rlp` portion of the test. The previous block is the modified genesis block as described by the `genesisBlockHeader` portion of the test. A set of pre-existing accounts are detailed in the `pre` portion and form the world state of the genesis block. 
 
