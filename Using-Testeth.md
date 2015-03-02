@@ -29,6 +29,7 @@ If you want to debug a single test within a result test `.json` file, you might 
 Some tests may use excessive resources when running, so by default they are disabled. Such tests require specific flag to be set in order to be executed. Like `--performance`, `--inputLimits`, `--memory`, `--quadratic`. You may also enable all of the tests by setting `--all` flag. Be careful. Disabled memory tests may stress your system to use 4GB of RAM and more.  
 
 That's it for test execution. To read more about command line options you may run `testeth` with `--help` option.  
+
 Now let's see what test cases are available.
 
 ##Test Cases
