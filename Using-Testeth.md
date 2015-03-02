@@ -1,6 +1,6 @@
 ##Testeth
 ###Ethereum cpp-client testeth tool for creation and execution of ethereum tests.  
-To run tests you should open folder  
+To run tests you should open folder (see also [Building Instructions](https://github.com/ethereum/cpp-ethereum/wiki))  
 
     ../cpp-ethereum/build/test/
  
