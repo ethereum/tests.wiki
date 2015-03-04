@@ -16,6 +16,11 @@ You could also use `--filltests` option to rerun test creation from .json files 
 
     ./testeth -t <TEST_SUITE>/<TEST_CASE> --filltests
 
+By default using `--filltests` option `testeth` recreate tests to the `ETHEREUM_TEST_PATH` folder. You might want to set this variable globally on your system like:
+
+    nano /etc/environment
+    ETHEREUM_TEST_PATH="/home/user/ethereum/tests"  (example)
+
 Filler files are test templates which are used to fill initial parameters defined at test specification ([Tests Wiki](https://github.com/ethereum/tests/wiki)) and then create a complete test `.json` file. You might find filler files very useful when creating your own tests.  
 
 To specify a concrete filler file for test creation use `--createtest` option:  
