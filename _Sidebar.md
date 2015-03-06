@@ -6,5 +6,5 @@
 * [[VM Tests]]
 * [[Transaction Tests]]
 * [[State Tests]]
-* [[Blockchain Tests II]]
 * [[Blockchain Tests]]
+* [[Blockchain Tests II]]
