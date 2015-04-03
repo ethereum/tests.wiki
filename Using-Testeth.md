@@ -21,13 +21,15 @@ By default using `--filltests` option `testeth` recreate tests to the `ETHEREUM_
     nano /etc/environment
     ETHEREUM_TEST_PATH="/home/user/ethereum/tests"
 
-Filler files are test templates which are used to fill initial parameters defined at test specification ([Tests Wiki](https://github.com/ethereum/tests/wiki)) and then create a complete test `.json` file. You might find filler files very useful when creating your own tests.  
+Filler files are test templates which are used to fill initial parameters defined at test specification ([Tests Wiki](https://github.com/ethereum/tests/wiki)) and then create a complete test `.json` file. You might find filler files very useful when creating your own tests. 
+
+The `--checkstate` option adds a BOOST error if the post state of filled test differs from it's `expected` section.
 
 To specify a concrete filler file for test creation use `--createtest` option:  
 
     ./testeth -t <TEST_SUITE>/<TEST_CASE> --createtest <TEST_FILLER>.json <TEST_FILE>.json
 
-If you want to debug a single test within a result test `.json` file, you might use the following command:
+If you want to debug (note: testeth should be build with VMTRACE=1) a single test within a result test `.json` file, you might use the following command:
 
     ./testeth --log_level=test_suite --run_test=<TEST_SUITE>/<TEST_CASE> --singletest <TEST_FILE>.json <TEST_NAME>
 
