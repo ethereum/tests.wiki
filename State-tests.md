@@ -64,7 +64,7 @@ The `logs` sections is a mapping between the blooms and their corresponding loge
 * `topics`: The topics of the logentry, given as an array of values.  
 
 Finally, there is one simple key `output`:
-* `output`: The data, given as an array of bytes, returned from the execution (using the `RETURN` instruction). See $DATA_ARRAY.
+* `output`: The data, given as an array of bytes, returned from the execution (using the `RETURN` instruction). See $DATA_ARRAY. In order to avoid big data files, there is one exception. If the output data is prefixed with `#`, the following number represents the size of the output, and not the output directly.
 
 ## misc.
  **$DATA_ARRAY** - type that intended to contain raw byte data   
