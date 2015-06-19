@@ -1,4 +1,4 @@
-## Blockchain Tests II
+## Blockchain Tests
 
 Found in `/BlockTests`, the blockchain tests aim is to test the basic verification of a blockchain.
 
