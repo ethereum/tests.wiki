@@ -36,5 +36,5 @@ RLP tests are located in in `/RLPTests`
 ```
 ###Sections
 
-* `in` - json representation of the rlp byte stream (*except values 'VALID' and 'INVALID')
-* `out` - rlp byte stream
+* `in` - json object (array, int, string) representation of the rlp byte stream (*except values 'VALID' and 'INVALID')
+* `out` - string of rlp bytes stream
