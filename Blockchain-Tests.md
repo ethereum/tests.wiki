@@ -64,7 +64,7 @@ It is generally expected that the test implementer will read `genesisBlockHeader
 
 ### Sections
 
-The `genesisBlockHeader` section:
+**The `genesisBlockHeader` section:**
 * `coinbase`: The 160-bit address to which all fees collected from the successful mining of this block be
 transferred, as returned by the `COINBASE` instruction.
 * `difficulty`: A scalar value corresponding to the difficulty level of this block. This can be alculated
@@ -94,18 +94,18 @@ executed and finalisations applied.
 each transaction in the transactions list portion of the block.
 * `uncleHash`: The Keccak 256-bit hash of the uncles list portion of this block
 
-The `pre` section:
+**The `pre` section:**
 as described in State Tests.
 
-The `blocks` section is a list of block objects, which have the following format:
+**The `blocks` section** is a list of block objects, which have the following format:
 
-The `rlp` section contains the complete rlp of the new block as described in the yellow paper in section 4.3.3.
+**The `rlp` section** contains the complete rlp of the new block as described in the yellow paper in section 4.3.3.
 
-The `blockHeader` section describes the block header of the new block in the same format as described in `genesisBlockHeader`.
+**The `blockHeader` section** describes the block header of the new block in the same format as described in `genesisBlockHeader`.
 
-The `transactions` section is a list of transactions which have the same format as in Transaction Tests.
+**The `transactions` section** is a list of transactions which have the same format as in Transaction Tests.
 
-The `uncleHeaders` section is a list of block headers which have the same format as descibed in `genesisBlockHeader`.
+**The `uncleHeaders` section ** is a list of block headers which have the same format as descibed in `genesisBlockHeader`.
 
-The `blocknumber` section is optional section which defines what is the order of this block. 
+**The `blocknumber` section** is optional section which defines what is the order of this block. 
 It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one. 
