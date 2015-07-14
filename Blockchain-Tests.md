@@ -15,12 +15,14 @@ It is generally expected that the test implementer will read `genesisBlockHeader
        "pre": { ... },
        "blocks" : [
            {
+               "blocknumber" : "1",
                "rlp": { ... },
                "blockHeader": { ... },
                "transactions": { ... },
                "uncleHeaders": { ... }
            },
            {
+               "blocknumber" : "2",
                "rlp": { ... },
                "blockHeader": { ... },
                "transactions": { ... },
@@ -33,18 +35,22 @@ It is generally expected that the test implementer will read `genesisBlockHeader
        "pre": { ... },
        "blocks" : [
            {
+               "blocknumber" : "3",
                "rlp": { ... },
            },
            {
+               "blocknumber" : "1",
                "rlp": { ... },
                "blockHeader": { ... },
                "transactions": { ... },
                "uncleHeaders": { ... }
            },
            {
+               "blocknumber" : "1",
                "rlp": { ... },
            },
            {
+               "blocknumber" : "2",
                "rlp": { ... },
                "blockHeader": { ... },
                "transactions": { ... },
@@ -100,3 +106,6 @@ The `blockHeader` section describes the block header of the new block in the sam
 The `transactions` section is a list of transactions which have the same format as in Transaction Tests.
 
 The `uncleHeaders` section is a list of block headers which have the same format as descibed in `genesisBlockHeader`.
+
+The `blocknumber` section is optional section which defines what is the order of this block. 
+It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one. 
