@@ -25,7 +25,7 @@ Filler files are test templates which are used to fill initial parameters define
 
 The `--checkstate` option adds a BOOST error if the post state of filled test differs from it's `expected` section.
 
-To specify a concrete test in a file for filling/running procedure use `--singletest` option:  
+To specify a concrete test in a TEST_CASE file for filling/running procedure use `--singletest` option:  
 
     ./testeth -t <TEST_SUITE>/<TEST_CASE> --singletest <TEST_NAME>
 
