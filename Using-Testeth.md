@@ -25,9 +25,9 @@ Filler files are test templates which are used to fill initial parameters define
 
 The `--checkstate` option adds a BOOST error if the post state of filled test differs from it's `expected` section.
 
-To specify a concrete filler file for test creation use `--createtest` option:  
+To specify a concrete test in a file for filling/running procedure use `--singletest` option:  
 
-    ./testeth -t <TEST_SUITE>/<TEST_CASE> --createtest <TEST_FILLER>.json <TEST_FILE>.json
+    ./testeth -t <TEST_SUITE>/<TEST_CASE> --singletest <TEST_NAME>
 
 If you want to debug (note: testeth should be build with VMTRACE=1) a single test within a result test `.json` file, you might use the following command:
 
