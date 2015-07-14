@@ -1,7 +1,7 @@
 ### Info
 * [[Using testeth]]
 * [Ethereum Wiki](https://github.com/ethereum/cpp-ethereum/wiki)
-* [Client-Fuzz-Testing]
+* [Client Fuzz Testing]
 
 ### Test Types
 * [[VM Tests]]
