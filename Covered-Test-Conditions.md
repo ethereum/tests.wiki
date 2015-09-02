@@ -1,6 +1,6 @@
 Here is a list of covered tests cases. Beware this test case maybe incomplete.
 
-- [TODO](#TODO)  
+- [TODO](#todo)  
 - [Transaction](#transaction)
 - [VM](#vm)
 - [State](#state)
@@ -14,15 +14,15 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
 
 ## TODO
  - Light client proof tests
- - SOLIDITY TESTS
-    -Contract Inheritance
-    -contracts with store clears and suicides
-    -make contract A call contract B method in which B destroys or call A to suicide 
-    -test all control structures and variable types
-    -try to overflow variables when computing something
-    -test Cryptographic Functions
-    -test Contract Related functions
-    -test Functions on addresses          
+ - SOLIDITY TESTS  
+    - Contract Inheritance  
+    - contracts with store clears and suicides  
+    - make contract A call contract B method in which B destroys or call A to suicide 
+    - test all control structures and variable types  
+    - try to overflow variables when computing something  
+    - test Cryptographic Functions  
+    - test Contract Related functions  
+    - test Functions on addresses          
 
 ## Transaction
 * tx sending to '' [stTransactionTest.json contract creation]
