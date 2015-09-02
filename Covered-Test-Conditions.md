@@ -1,5 +1,17 @@
 Here is a list of covered tests cases. Beware this test case maybe incomplete.
 
+- [TODO](#TODO)  
+- [Transaction](#transaction)
+- [VM](#vm)
+- [State](#state)
+- [Blockchain](#blockchain)
+- [RLP](#rlp)
+- [PoW](#pow)
+- [Trie](#trie)
+- [ABI](#abi)
+- [Miscellaneous](#miscellaneous)
+
+
 ## TODO
  - Light client proof tests
  - SOLIDITY TESTS
@@ -12,7 +24,7 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
     -test Contract Related functions
     -test Functions on addresses          
 
-## Transaction tests
+## Transaction
 * tx sending to '' [stTransactionTest.json contract creation]
 * tx sending to '0000000000000000000000000000000000000000' [stTransactionTest.json TransactionSendingToZero]
 * tx with too few rlp elements [ttTransactionTest.json TransactionWithTooFewRLPElements]
@@ -50,7 +62,7 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
 * compute RIPEMD160 (CALL to 2), SSTORE, and then retrieve should be 32bytes.  Same with ECRECOVER [stSystemOperationsTestFiller.json, stPreCompiledContracts.json]
 * SSTORE maxrefund is floor(50%) [stRefundTest.json]
 
-# VM tests
+# VM
 
 * Zero-size memory expansions for CALL, CALLCODE, CREATE, CODECOPY CALLDATACOPY, EXTCODECOPY, SHA3
 * All opcodes using addresses, where the address input is greater than 2^160, particularly where the address mod 2^160 is a "useful" address
@@ -73,11 +85,11 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
 * recursive and depth checking [stRecursiveCreate.json]
 * Cannot jump onto a jump
 
-## RLP tests
+## RLP
 * empty trie.
 
 
-## Extreme-bound tests
+## Extreme-bound
 * Test all instructions with operands close to limits (2^160, 2^160 - 1, 2^256 - 1), one at a time; other operands should have reasonable values.
 * every opcode is tested with every permutation of 0,1,2^160, 2^160 - 1, 2^256 - 2, 2^256 - 1
 
@@ -87,7 +99,7 @@ The address of the new account is defined as being the rightmost 160 bits of the
 * StateTests/stSystemOperationsTest.json - CreateHashCollision
 
 
-## STATE
+## State
 
 ### CREATION
 * CREATE->CREATE->CREATE... chain [stRecursiveCreate.json   recursiveCreate]
