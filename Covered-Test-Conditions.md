@@ -24,8 +24,8 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
     - test Functions on addresses          
 
 ## Transaction
-* tx with too few rlp elements [ttTransactionTest.json TransactionWithTooFewRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx with too many rlp elements [ttTransactionTest.json TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with too few rlp elements [ttTransactionTest.json-TransactionWithTooFewRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with too many rlp elements [ttTransactionTest.json-TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
 * tx with extra bytes at the end that do not make up a valid rlp element[ttTransactionTest.json TransactionWithTooManyRLPElements, ttWrongRLPTransaction.json RLPExtraRandomByteAtTheEnd]
 * tx with an rlp element extending beyond the end (check for buffer overflow vulns)[ttTransactionTest.json Transaction*Overflow]
 * tx where some rlp elements are lists when they shouldn't be (ttWrongRLPTransaction.json RLPElementIsListWhenItShouldntBe2)
