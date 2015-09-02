@@ -24,9 +24,8 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
     - test Functions on addresses          
 
 ## Transaction
-* tx sending to '0000000000000000000000000000000000000000' [stTransactionTest.json TransactionSendingToZero]
-* tx with too few rlp elements [ttTransactionTest.json TransactionWithTooFewRLPElements]
-* tx with too many rlp elements [ttTransactionTest.json TransactionWithTooManyRLPElements]
+* tx with too few rlp elements [ttTransactionTest.json TransactionWithTooFewRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with too many rlp elements [ttTransactionTest.json TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
 * tx with extra bytes at the end that do not make up a valid rlp element[ttTransactionTest.json TransactionWithTooManyRLPElements, ttWrongRLPTransaction.json RLPExtraRandomByteAtTheEnd]
 * tx with an rlp element extending beyond the end (check for buffer overflow vulns)[ttTransactionTest.json Transaction*Overflow]
 * tx where some rlp elements are lists when they shouldn't be (ttWrongRLPTransaction.json RLPElementIsListWhenItShouldntBe2)
@@ -99,6 +98,7 @@ The address of the new account is defined as being the rightmost 160 bits of the
 
 ## State
 * tx sending to '' [stTransactionTest.json contract creation]
+* tx sending to '0000000000000000000000000000000000000000' [stTransactionTest.json TransactionSendingToZero]
 
 ### CREATION
 * CREATE->CREATE->CREATE... chain [stRecursiveCreate.json   recursiveCreate]
