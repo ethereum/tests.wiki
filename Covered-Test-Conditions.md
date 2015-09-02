@@ -11,7 +11,6 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
 - [ABI](#abi)
 - [Miscellaneous](#miscellaneous)
 
-
 ## TODO
  - Light client proof tests
  - SOLIDITY TESTS  
@@ -25,7 +24,6 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
     - test Functions on addresses          
 
 ## Transaction
-* tx sending to '' [stTransactionTest.json contract creation]
 * tx sending to '0000000000000000000000000000000000000000' [stTransactionTest.json TransactionSendingToZero]
 * tx with too few rlp elements [ttTransactionTest.json TransactionWithTooFewRLPElements]
 * tx with too many rlp elements [ttTransactionTest.json TransactionWithTooManyRLPElements]
@@ -100,6 +98,7 @@ The address of the new account is defined as being the rightmost 160 bits of the
 
 
 ## State
+* tx sending to '' [stTransactionTest.json contract creation]
 
 ### CREATION
 * CREATE->CREATE->CREATE... chain [stRecursiveCreate.json   recursiveCreate]
