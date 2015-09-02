@@ -24,15 +24,24 @@ Here is a list of covered tests cases. Beware this test case maybe incomplete.
     - test Functions on addresses          
 
 ## Transaction
-* tx with too few rlp elements - [TransactionWithTooFewRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx with too many rlp elements - [TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx with extra bytes at the end that do not make up a valid rlp element - [TransactionWithTooManyRLPElements, ttWrongRLPTransaction.json RLPExtraRandomByteAtTheEnd](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx with an rlp element extending beyond the end (check for buffer overflow vulnerabilities) -[ttTransactionTest.json Transaction*Overflow](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx where some rlp elements are lists when they shouldn't be - [RLPElementIsListWhenItShouldntBe2](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttWrongRLPTransaction.json)
-* tx which is not an rlp list at all - [TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx where v < 27 in the sig - [ttTransactionTest.json WrongVRSTestVl27](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx where v >= 31 in the sig - [WrongVRSTestVge31](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
-* tx where r >= 2**256 - 2**32 - 977 (ie. secp256k1p) - [TransactionWithRvalueOverflow](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with too few rlp elements 
+    - [TransactionWithTooFewRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with too many rlp elements 
+    - [TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with extra bytes at the end that do not make up a valid rlp element 
+    - [TransactionWithTooManyRLPElements, ttWrongRLPTransaction.json RLPExtraRandomByteAtTheEnd](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx with an rlp element extending beyond the end (check for buffer overflow vulnerabilities) 
+    -[ttTransactionTest.json Transaction*Overflow](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx where some rlp elements are lists when they shouldn't be 
+    - [RLPElementIsListWhenItShouldntBe2](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttWrongRLPTransaction.json)
+* tx which is not an rlp list at all 
+     - [TransactionWithTooManyRLPElements](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx where v < 27 in the sig 
+     - [ttTransactionTest.json WrongVRSTestVl27](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx where v >= 31 in the sig 
+    - [WrongVRSTestVge31](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
+* tx where r >= 2**256 - 2**32 - 977 (ie. secp256k1p) 
+    - [TransactionWithRvalueOverflow](https://github.com/ethereum/tests/blob/develop/TransactionTests/ttTransactionTest.json)
 * tx where s >= secp256k1n (ttTransactionTest.json TransactionWithSvalueOverflow )
 * tx with not enough gas to be valid, but whose execution has enough SSTORE clears to bring is back up (should be invalid) [stTransationTest.json Test ContractStoreClearsOOG]
 * tx going OOG with SSTORE clears [ stTransactionTestsFiller.json   Test  ContractStoreClearsOOG]
