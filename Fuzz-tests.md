@@ -24,7 +24,7 @@ where <TEST> is either a path to file.json with test filler or a stream of test 
 Test filler contains instructions on how test should be generated. But you don't need to worry about this, you could use a client testing tool for random tests.
 
 #### Test Script
-There is a helpful tool to run this tests automatically:
+There is a helpful tool to run tests automatically:
 
 https://github.com/winsvega/ethereum-scripts/blob/master/fuzztest/test.sh
 
