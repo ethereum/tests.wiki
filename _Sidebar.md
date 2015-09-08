@@ -1,5 +1,6 @@
 ### Info
 * [[Using testeth]]
+* [[Fuzz tests]]
 * [Ethereum Wiki](https://github.com/ethereum/cpp-ethereum/wiki)
 * [[Client Fuzz Testing]]
 
