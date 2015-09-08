@@ -28,7 +28,7 @@ There is a helpful tool to run tests automatically:
 
 https://github.com/winsvega/ethereum-scripts/blob/master/fuzztest/test.sh
 
-Just modify your clients paths accordingly and you could use this tool with testeth.
+Just **modify** your **clients paths** accordingly in **test.sh** and you could use this tool with testeth.
 Now what are the features. This tool calls testeth to generate test for the given Test Suite and then pass the result to testeth(cpp), ethtest(go), python so to check it.
 
 ```
