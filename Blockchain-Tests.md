@@ -15,6 +15,7 @@ It is generally expected that the test implementer will read `genesisBlockHeader
        "pre": { ... },
        "blocks" : [
            {
+               "chainname" : "A",
                "blocknumber" : "1",
                "rlp": { ... },
                "blockHeader": { ... },
@@ -22,6 +23,7 @@ It is generally expected that the test implementer will read `genesisBlockHeader
                "uncleHeaders": { ... }
            },
            {
+               "chainname" : "A",
                "blocknumber" : "2",
                "rlp": { ... },
                "blockHeader": { ... },
@@ -35,6 +37,7 @@ It is generally expected that the test implementer will read `genesisBlockHeader
        "pre": { ... },
        "blocks" : [
            {
+               "chainname" : "B",
                "blocknumber" : "3",
                "rlp": { ... },
            },
@@ -107,5 +110,7 @@ as described in State Tests.
 
 **The `uncleHeaders` section** is a list of block headers which have the same format as descibed in `genesisBlockHeader`.
 
-**The `blocknumber` section** is optional section which defines what is the order of this block. 
-It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one. 
+**The `blocknumber` section** is **optional** section which defines what is the order of this block. 
+It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one.
+
+**The `chainname` section** is **optional** too. It is used for defining forks at the same tests. You could mine blocks to chain "A": 1, 2, 3 then to chain "B": 1, 2, 3, 4 (chainB becomes primary). Then again to chain "A": 4, 5, 6  (chainA becomes primary) and so on. chainname could also be defined in uncle header section. If defined in uncle header it tells on which chain's block uncle header would be populated from. 
