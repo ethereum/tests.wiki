@@ -100,6 +100,9 @@ each transaction in the transactions list portion of the block.
 **The `pre` section:**
 as described in State Tests.
 
+**The `expect` section:**
+as described in State Tests. **Use this section to check that result postState is correct**.
+
 **The `blocks` section** is a list of block objects, which have the following format:
 
 **The `rlp` section** contains the complete rlp of the new block as described in the yellow paper in section 4.3.3.
@@ -112,9 +115,27 @@ as described in State Tests.
 
 ### Optional BlockHeader Sections 
 
-**The `"blocknumber" = "int"` section** is **optional** section which defines what is the order of this block. 
+**The `"blocknumber" = "int"` section** is section which defines what is the order of this block. 
 It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one.
 
-**The `"chainname" = "string"` section** is **optional** too. It is used for defining forks at the same tests. You could mine blocks to chain "A": 1, 2, 3 then to chain "B": 1, 2, 3, 4 (chainB becomes primary). Then again to chain "A": 4, 5, 6  (chainA becomes primary) and so on. chainname could also be defined in uncle header section. If defined in uncle header it tells on which chain's block uncle header would be populated from.
+**The `"chainname" = "string"` section** This is used for defining forks at the same tests. You could mine blocks to chain "A": 1, 2, 3 then to chain "B": 1, 2, 3, 4 (chainB becomes primary). Then again to chain "A": 4, 5, 6  (chainA becomes primary) and so on. chainname could also be defined in uncle header section. If defined in uncle header it tells on which chain's block uncle header would be populated from.
 
-**"RelTimestamp" = "value" ** - set current timestamp to be populated from parentBlock.timestamp + value.
+**`"RelTimestamp" = "int"` ** - set current timestamp to be populated from parentBlock.timestamp + int and recalculate block header difficulty.
+
+**`"populateFromBlock" = "int"` ** - construct this blockheader from defined imported block number.
+
+**`"expectException" = "string"` ** - set the name of the exeption which is expected to be thrown when importing this block to the chain. If no expectException is set and exeption is thrown, it is considered unexpected exception and therefore block test filling is invalid. The same would be if exoectException is set but no exception is thrown. Exception names are printed in debug log.
+
+### Optional UncleHeader Sections 
+
+**`"sameAsPreviousSibling" = ""` ** - construct this uncleheader to be the same as previously imported uncle header.
+
+**`"sameAsBlock" = "int"` ** - construct this uncleheader to be the same as defined imported block's header.
+
+**`"sameAsPreviousBlockUncle" = "int"` ** - construct this uncleheader to be the same as defined uncle's header of the previous block.
+
+**`"overwriteAndRedoPoW" = "string"` ** - overwrite in current uncleheader field with the given name and recalculate seal hashes and difficulty. Require field with the given name to be set in uncleheader section.
+
+**`"populateFromBlock" = "int"` ** - construct this uncleheader from defined imported block. The result uncleheader number would be defined block..number + 1. **(Use this function to create valid uncleblock headers.)**
+
+
