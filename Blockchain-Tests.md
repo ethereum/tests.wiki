@@ -101,7 +101,7 @@ each transaction in the transactions list portion of the block.
 as described in State Tests.
 
 `"expect"` section: 
-as described in State Tests. **Use this section to check that result postState is correct**.
+as described in [[State Tests]]. **Use this section to check that result postState is correct**.
 
 `"blocks` section is a list of block objects, which have the following format:
 
