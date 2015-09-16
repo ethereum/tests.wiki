@@ -58,7 +58,7 @@ The `pre` and `post` sections each have the same format of a mapping between add
 * `code`: The body code of the account, given as an array of byte values. See $DATA_ARRAY.
 * `storage`: The account's storage, given as a mapping of keys to values. For key used notion of string as digital or hex number e.g: `"1200"` or `"0x04B0"` For values used $DATA_ARRAY.
 
-When creating StateTest filler, instead of `post` section the `**expect**` section is defined (optional) that could contain incomplete set of `balance`, `nonce`, `code` and `storage` values. This then would be checked against filled postState and if not matched the exception would be thrown.** Requires `testeth --checkstate` option**. 
+When creating StateTest filler, instead of `post` section the **`expect`** section is defined (optional) that could contain incomplete set of `balance`, `nonce`, `code` and `storage` values. This then would be checked against filled postState and if not matched the exception would be thrown. **Requires `testeth --checkstate` option**. 
 
 The `logs` sections is a mapping between the blooms and their corresponding logentries. Each logentry has the format:
 * `address`: The address of the logentry.
