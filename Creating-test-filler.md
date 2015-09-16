@@ -18,6 +18,6 @@ StateTest define pre-state with contracts and it's code, a transaction and tests
 
 Note that some test scenarios could not be filled with fillers. For example Transaction tests has test with invalid RLP of a transaction that are forged manually (https://github.com/ethereum/tests/blob/develop/TransactionTests/ttWrongRLPTransaction.json). This file could not be refilled with testeth. Same with bcInvalidRLPTest (https://github.com/ethereum/tests/blob/develop/BlockchainTests/bcInvalidRLPTest.json).
 
-I hope this wiki answers some questions on how to add a new test to the Ethereum repo. If you have any more questions join skype #DEV Tests channel and feel free to ask.
+I hope this wiki answers some questions on how to add a new test to the Ethereum repo. If you have any more questions join skype `#DEV Tests` channel and feel free to ask.
 
 
