@@ -1,5 +1,5 @@
 If you want to add a test to existing Ethereum test repository (https://github.com/ethereum/tests/) 
-be aware that a lot of the tests in there are created from test fillers. This means that actual test file would be overwritten with next core update and all test in it would be refilled. This means that you have to get latest ethereum-cpp develop testeth to fill the tests manually.
+be aware that a lot of the tests in there are created from test fillers. This means that actual test file would be overwritten with next core update and all test in it would be refilled. So you have to get the latest ethereum-cpp develop testeth to fill the tests manually.
 
 To check how your test is working use testeth (https://github.com/ethereum/tests/wiki/Using-Testeth) with `--filltests --checkstate` option. Define your test suite with `-t <TestSuite>/<TestCase>`  where <TestCase> is the name of the filler file without 'Filler' word at the end. 
 
