@@ -101,7 +101,7 @@ each transaction in the transactions list portion of the block.
 as described in State Tests.
 
 `"expect"` section: 
-as described in [[State Tests]]. **Use this section to check that result postState is correct**.
+as described in [[State Tests]]. **Use this section to check that result postState is correct** when filling the tests.
 
 `"blocks` section is a list of block objects, which have the following format:
 
@@ -113,7 +113,7 @@ as described in [[State Tests]]. **Use this section to check that result postSta
 
 `"uncleHeaders"` section is a list of block headers which have the same format as descibed in `genesisBlockHeader`.
 
-### Optional BlockHeader Sections 
+### Optional BlockHeader Sections (test fillers)
 
 `"blocknumber" = "int"` section is section which defines what is the order of this block. 
 It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one.
@@ -126,7 +126,7 @@ It is used to define situation when you have 3 blocks already imported but then 
 
 `"expectException" = "string"` - set the name of the exeption which is expected to be thrown when importing this block to the chain. If no expectException is set and exeption is thrown, it is considered unexpected exception and therefore block test filling is invalid. The same would be if exoectException is set but no exception is thrown. Exception names are printed in debug log.
 
-### Optional UncleHeader Sections 
+### Optional UncleHeader Sections (test fillers)
 
 `"sameAsPreviousSibling" = ""` - construct this uncleheader to be the same as previously imported uncle header.
 
