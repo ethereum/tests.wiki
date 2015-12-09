@@ -3,7 +3,7 @@
 * [[Creating test filler]]
 * [[Fuzz tests]]
 * [[Client Fuzz Testing]] (for developers)
-* [Ethereum Wiki](https://github.com/ethereum/cpp-ethereum/wiki)
+* [Ethereum Wiki](https://github.com/ethereum/webthree-umbrella/wiki)
 * [Ethereum Development Tutorial](https://github.com/ethereum/wiki/wiki/Ethereum-Development-Tutorial)
 
 ### Test Types
