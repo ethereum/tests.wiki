@@ -9,7 +9,8 @@ If it is an invalid transaction, the transaction and the sender object will be m
 {  
    "transactionTest1": {  
       "rlp" : "bytearray",  
-      "sender" : "address",  
+      "sender" : "address",
+      "blocknumber" : "1000000"
       "transaction" : {  
             "nonce" : "int",  
             "gasPrice" : "int",  
@@ -40,3 +41,4 @@ If it is an invalid transaction, the transaction and the sender object will be m
 * `value` - A scalar value equal to the number of Wei to be transferred to the message call's recipient or, in the case of contract creation, as an endowment to the newly created account.
 * `v, r, s` - Values corresponding to the signature of the transaction and used to determine the sender of the transaction.
 * `sender` - the address of the sender, derived from the v,r,s values.
+* `blocknumber` - indicates network rules for the transaction. since blocknumber = **1000000** Homestead ruleas are applied to transaction. (see https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2.mediawiki)
