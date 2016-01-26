@@ -3,9 +3,7 @@
 Found in `/BlockTests`, the blockchain tests aim is to test the basic verification of a blockchain.
 
 `/BlockTests` - general blockchain tests. All blocks are built on network: Frontier.
-
 `/BlockTests/Homestead` - homestead blockchain tests. All blocks are built on network: Homestead.
-
 `/BlockTests/TestNetwork` - transition blockchain tests. All blocks before 5th are built on network: Frontier, than each block should correspond to Homestead rules.
 
 It is based around the notion of executing a list of single blocks, described by the `blocks` portion of the test. The first block is the modified genesis block as described by the `genesisBlockHeader` portion of the test. A set of pre-existing accounts are detailed in the `pre` portion and form the world state of the genesis block. 
