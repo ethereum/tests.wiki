@@ -102,6 +102,10 @@ each transaction in the transactions list portion of the block.
 `"pre"` section:
 as described in State Tests.
 
+`"postState"` section:
+as described in State Tests (section - post).
+
+
 `"expect"` section: 
 as described in [[State Tests]]. **Use this section to check that result postState is correct** when filling the tests.
 
@@ -117,12 +121,12 @@ as described in [[State Tests]]. **Use this section to check that result postSta
 
 ### Optional BlockHeader Sections (Information fields)
 
-`"blocknumber" = "int"` section is section which defines what is the order of this block. 
+`"blocknumber" = "int"` is section which defines what is the order of this block. 
 It is used to define situation when you have 3 blocks already imported but then it comes new version of the block 2 and 3 and thus you might have new best blockchain with blocks 1 2' 3' instead previous. If `blocknumber` is undefined then it is assumed that blocks are imported one by one. When running test, this field could be used for information purpose only.
 
-`"chainname" = "string"` section This is used for defining forks at the same tests. You could mine blocks to chain "A": 1, 2, 3 then to chain "B": 1, 2, 3, 4 (chainB becomes primary). Then again to chain "A": 4, 5, 6  (chainA becomes primary) and so on. chainname could also be defined in uncle header section. If defined in uncle header it tells on which chain's block uncle header would be populated from. When running test, this field could be used for information purpose only.
+`"chainname" = "string"` This is used for defining forks at the same tests. You could mine blocks to chain "A": 1, 2, 3 then to chain "B": 1, 2, 3, 4 (chainB becomes primary). Then again to chain "A": 4, 5, 6  (chainA becomes primary) and so on. chainname could also be defined in uncle header section. If defined in uncle header it tells on which chain's block uncle header would be populated from. When running test, this field could be used for information purpose only.
 
-`"chainname" = "string"` section. Defines on which network rules this block was mined. (see https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2.mediawiki). When running test, this field could be used for information purpose only.
+`"chainname" = "string"`Defines on which network rules this block was mined. (see https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2.mediawiki). When running test, this field could be used for information purpose only.
 
 `"RelTimestamp" = "int"` - set current timestamp to be populated from parentBlock.timestamp + int and recalculate block header difficulty.
 
