@@ -2,7 +2,7 @@
 
 Found in `/BlockTests`, the blockchain tests aim is to test the basic verification of a blockchain.
 
-`/BlockTests` - general blockchain tests. All blocks are built on network: Frontier.
+`/BlockTests` - general blockchain tests. All blocks are built on network: Frontier.  
 `/BlockTests/Homestead` - homestead blockchain tests. All blocks are built on network: Homestead.
 `/BlockTests/TestNetwork` - transition blockchain tests. All blocks before 5th are built on network: Frontier, than each block should correspond to Homestead rules.
 
