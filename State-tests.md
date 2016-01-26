@@ -38,7 +38,7 @@ The `env` section:
 * `currentCoinbase`: The current block's coinbase address, to be returned by the `COINBASE` instruction.
 * `currentDifficulty`: The current block's difficulty, to be returned by the `DIFFICULTY` instruction.
 * `currentGasLimit`: The current block's gas limit.
-* `currentNumber`: The current block's number.
+* `currentNumber`: The current block's number. Also indicates network rules for the transaction. Since blocknumber = **1000000** Homestead rules are applied to transaction. (see https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2.mediawiki)
 * `currentTimestamp`: The current block's timestamp.
 * `previousHash`: The previous block's hash.
 
