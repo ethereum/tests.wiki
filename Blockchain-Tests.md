@@ -128,13 +128,18 @@ It is used to define situation when you have 3 blocks already imported but then 
 
 `"chainname" = "string"`Defines on which network rules this block was mined. (see https://github.com/ethereum/EIPs/blob/master/EIPS/eip-2.mediawiki). When running test, this field could be used for information purpose only.
 
+# Filler parameters 
+(Test generation only)
+
 `"RelTimestamp" = "int"` - set current timestamp to be populated from parentBlock.timestamp + int and recalculate block header difficulty.
 
 `"populateFromBlock" = "int"` - construct this blockheader from defined imported block number.
 
 `"expectException" = "string"` - set the name of the exeption which is expected to be thrown when importing this block to the chain. If no expectException is set and exeption is thrown, it is considered unexpected exception and therefore block test filling is invalid. The same would be if exoectException is set but no exception is thrown. Exception names are printed in debug log.
 
-### Optional UncleHeader Sections (test fillers)
+### Optional UncleHeader Sections
+# Filler parameters 
+(Test generation only)
 
 `"sameAsPreviousSibling" = ""` - construct this uncleheader to be the same as previously imported uncle header.
 
