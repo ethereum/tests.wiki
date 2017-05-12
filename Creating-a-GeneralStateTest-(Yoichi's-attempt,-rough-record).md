@@ -15,6 +15,8 @@ make
 
 This PR was still work in progress, but I thought it would perform correctly for this particular test case.
 
+I also checked out https://github.com/ethereum/tests in `~/src/tests` (`develop` branch).
+
 ## writing test source
 
 ### writing the code
