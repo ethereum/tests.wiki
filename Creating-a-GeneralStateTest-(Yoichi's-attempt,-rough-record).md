@@ -1,8 +1,24 @@
 ## choosing what to test
 
+I'm going to test "RETURNDATACOPY" in the beginning should copy zero's into the memory.
 
+## checking out sources
 
-## writing src
+## writing test source
+
+### writing the code
+
+I thought I should fill the memory with some random data first, and then perform "RETURNDATACOPY".  Also, the result of the RETURNDATACOPY should be visible somewhere in the state, so I have to MLOAD and SSTORE the result of the RETURNDATACOPY.
+
+The program looks like this
+```
+a
+b
+c
+```
+
+### writing a pre-state
+
 
 
 ## generating the test
