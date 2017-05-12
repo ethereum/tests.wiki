@@ -142,6 +142,11 @@ Compiled cpp-ethereum, and ran
 ETHEREUM_TEST_PATH="../../tests" test/testeth -t StateTestsGeneral/stReturnDataTest -- --filltests --checkstate
 ```
 
+Back in the `tests` tree, I added the filled test into the branch.
+```
+git add ../../../GeneralStateTests/stReturnDataTest/returndatacopy_initial.json 
+git commit
+```
 
 ## and then?
 
