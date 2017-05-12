@@ -65,6 +65,9 @@ The program looks like this
 ;; an implicit `STOP` follows.
 ```
 
+So, the callee should contain the code
+`0x306000526020600060000e600051600055`
+
 ### writing a pre-state
 
 I expect the storage index 0 to be changed into zero.  So, in the pre-state, the storage index 0 should contain something non-zero.
