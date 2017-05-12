@@ -70,6 +70,9 @@ The program looks like this
 So, the callee should contain the code
 `0x306000526020600060000e600051600055`
 
+And then I was told to use [LLL](https://github.com/ethereum/cpp-ethereum/wiki/LLL-PoC-6/04fae9e627ac84d771faddcf60098ad09230ab58) and the code became
+`(MSTORE 0 0x112233445566778899aabbccddeeff) (RETURNDATACOPY 32 0 0) (SSTORE 0 (MLOAD 0))`
+
 ### writing a pre-state
 
 I expect the storage index 0 to be changed into zero.  So, in the pre-state, the storage index 0 should contain something non-zero.
