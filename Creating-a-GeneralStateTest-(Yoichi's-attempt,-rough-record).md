@@ -34,7 +34,7 @@ stCallDelegateCodesHomestead/          stEIP150Specific/             stMemExpand
 
 Maybe I need a new directory `stReturnDataTest`.
 
-I created a file `~/src/tests/src/GeneralTestsFilter/stReturnDataTest/returndatacopy_initialFilter.json`.
+I created a file `~/src/tests/src/GeneralTestsFiller/stReturnDataTest/returndatacopy_initialFiller.json`.
 
 I took a test filter `mstore_dejavu.json` and started working from there.
 
