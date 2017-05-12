@@ -72,6 +72,22 @@ So, the callee should contain the code
 
 I expect the storage index 0 to be changed into zero.  So, in the pre-state, the storage index 0 should contain something non-zero.
 
+So, this account should be called.
+```
+            "0x0f572e5295c57f15886f9b263e2f6d2d6c7b5ec6" : {
+                "balance" : "0x0de0b6b3a7640000",
+                "code" : "0x306000526020600060000e600051600055",
+                "nonce" : "0x00",
+                "storage" : {
+                    "0x00" : "0x01"
+                }
+            },
+```
+
+## writing an expectation
+
+The expectation is that: if it's metropolis, the storage at index 0 should change into zero.  If it's before metropolis, the storage at index 0 should remain 1.
+
 ## generating the test
 
 
