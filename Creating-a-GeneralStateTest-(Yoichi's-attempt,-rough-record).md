@@ -1,8 +1,19 @@
 ## choosing what to test
 
-I'm going to test "RETURNDATACOPY" in the beginning should copy zero's into the memory.
+I was going to test "RETURNDATACOPY" in the beginning should copy zero's into the memory.
 
 ## checking out sources
+
+I checked out  https://github.com/ethereum/cpp-ethereum/pull/4062  at `~/src/cpp-ethereum`, and
+
+```
+mkdir -p ~/src/cpp-ethereum/build
+cd ~/src/cpp-ethereum/build
+cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_COMPILER_LAUNCHER=ccache -DVMTRACE=1 ..
+make
+```
+
+This PR was still work in progress, but I thought it would perform correctly for this particular test case.
 
 ## writing test source
 
