@@ -131,6 +131,12 @@ Above resulted in a filter file in this commit https://github.com/pirapira/tests
 
 ## generating the test
 
+### changing cpp-ethereum to run the added test
+
+I created a branch `returndata_test` from `returndata` in `cpp-ethereum`.
+
+I added a line after https://github.com/ethereum/cpp-ethereum/blob/develop/test/tools/jsontests/StateTests.cpp#L180
+
 
 ## and then?
 
