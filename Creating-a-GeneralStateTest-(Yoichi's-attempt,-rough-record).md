@@ -36,6 +36,8 @@ Maybe I need a new directory `stReturnDataTest`.
 
 I created a file `~/src/tests/src/GeneralTestsFilter/stReturnDataTest/returndatacopy_initial.json`.
 
+I took a test filter `mstore_dejavu.json` and started working from there.
+
 ### writing the code
 
 I thought I should fill the memory with some random data first, and then perform "RETURNDATACOPY".  Also, the result of the RETURNDATACOPY should be visible somewhere in the state, so I have to MLOAD and SSTORE the result of the RETURNDATACOPY.
@@ -87,6 +89,42 @@ So, this account should be called.
 ## writing an expectation
 
 The expectation is that: if it's metropolis, the storage at index 0 should change into zero.  If it's before metropolis, the storage at index 0 should remain 1.
+
+```
+        "expect" : [
+            {   "indexes" : {
+                   "data" : -1,
+                   "gas" : -1,
+                   "value" : -1
+                },
+                "network" : ["EIP150", "EIP158", "Frontier", "Homestead"],
+                "result" : {
+                    "0x0f572e5295c57f15886f9b263e2f6d2d6c7b5ec6" : {
+                        "storage" : {
+                            "0x00" : "0x01"
+                        }
+                    }
+                }
+            },
+            {   "indexes" : {
+                   "data" : -1,
+                   "gas" : -1,
+                   "value" : -1
+                },
+                "network" : ["Metropolis"],
+                "result" : {
+                    "0x0f572e5295c57f15886f9b263e2f6d2d6c7b5ec6" : {
+                        "storage" : {
+                            "0x00" : "0x00"
+                        }
+                    }
+                }
+            }
+        ],
+```
+
+Above resulted in a filter file in this commit https://github.com/pirapira/tests/commit/b9b9141b3cdd9f72dc5b59bd00f04339290df10c
+
 
 ## generating the test
 
