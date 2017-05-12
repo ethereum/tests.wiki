@@ -21,7 +21,7 @@ I also checked out https://github.com/ethereum/tests in `~/src/tests` (`develop`
 
 ### choosing a test file
 
-I looked at `~/src/tests/GeneralStateTests`.
+I looked at `~/src/tests/src/GeneralStateTestsFilter`.
 
 ```
 stAttackTest/                          stChangedEIP150/              stEIP158Specific/           stMemoryStressTest/         stRecursiveCreate/  stSystemOperationsTest/
@@ -34,7 +34,7 @@ stCallDelegateCodesHomestead/          stEIP150Specific/             stMemExpand
 
 Maybe I need a new directory `stReturnDataTest`.
 
-I created a file `stReturnDataTest/returndatacopy_initial.json`.
+I created a file `~/src/tests/src/GeneralTestsFilter/stReturnDataTest/returndatacopy_initial.json`.
 
 ### writing the code
 
