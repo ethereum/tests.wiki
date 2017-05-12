@@ -154,4 +154,12 @@ I created a branch in `tests`.  https://github.com/pirapira/tests/tree/returndat
 
 In a `cpp-ethereum`, I specified the branch as the jsontest submodule.  https://github.com/ethereum/cpp-ethereum/pull/4076/commits/6182eabdc46acef2d8987f4d8b3b6ad18c2d4c9f
 
+but that was not enough I had to
+```
+git submodule sync
+git submodule update --remote
+git add test/jsontest
+git commit
+```
+
 I'm waiting for Travis what it does.
