@@ -34,6 +34,8 @@ stCallDelegateCodesHomestead/          stEIP150Specific/             stMemExpand
 
 Maybe I need a new directory `stReturnDataTest`.
 
+I created a file `stReturnDataTest/returndatacopy_initial.json`.
+
 ### writing the code
 
 I thought I should fill the memory with some random data first, and then perform "RETURNDATACOPY".  Also, the result of the RETURNDATACOPY should be visible somewhere in the state, so I have to MLOAD and SSTORE the result of the RETURNDATACOPY.
