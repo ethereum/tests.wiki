@@ -137,6 +137,11 @@ I created a branch `returndata_test` from `returndata` in `cpp-ethereum`.
 
 I added a line after https://github.com/ethereum/cpp-ethereum/blob/develop/test/tools/jsontests/StateTests.cpp#L180
 
+Compiled cpp-ethereum, and ran
+```
+ETHEREUM_TEST_PATH="../../tests" test/testeth -t StateTestsGeneral/stReturnDataTest -- --filltests --checkstate
+```
+
 
 ## and then?
 
