@@ -49,7 +49,7 @@ c
 
 ### writing a pre-state
 
-
+I expect the storage index 0 to be changed into zero.  So, in the pre-state, the storage index 0 should contain something non-zero.
 
 ## generating the test
 
