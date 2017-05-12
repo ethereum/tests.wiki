@@ -145,6 +145,6 @@ ETHEREUM_TEST_PATH="../../tests" test/testeth -t StateTestsGeneral/stReturnDataT
 
 ## and then?
 
-file a PR to cpp-ethereum?
+In `tests`, create a branch.
 
-file a PR to test?  or this is not necessary?
+In a `cpp-ethereum`, specify the branch as the test.
