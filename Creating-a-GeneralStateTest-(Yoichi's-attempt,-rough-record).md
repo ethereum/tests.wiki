@@ -145,6 +145,8 @@ ETHEREUM_TEST_PATH="../../tests" test/testeth -t StateTestsGeneral/stReturnDataT
 
 ## and then?
 
-In `tests`, create a branch.
+I created a branch in `tests`.  https://github.com/pirapira/tests/tree/returndatacopy_initial
 
-In a `cpp-ethereum`, specify the branch as the test.
+In a `cpp-ethereum`, I specified the branch as the jsontest submodule.  https://github.com/ethereum/cpp-ethereum/pull/4076/commits/6182eabdc46acef2d8987f4d8b3b6ad18c2d4c9f
+
+I'm waiting for Travis what it does.
