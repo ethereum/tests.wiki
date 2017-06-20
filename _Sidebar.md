@@ -7,7 +7,7 @@
 ### Test Types
 * [[VM Tests]]
 * [[Transaction Tests]]
-* [[State Tests]]
+* [[General State Tests]]
 * [[Blockchain Tests]]
 * [[RLP Tests]]
 * [[Difficulty Tests]]
