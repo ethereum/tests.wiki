@@ -150,59 +150,17 @@ git commit
 
 ## and then?
 
-I created a branch in `tests`.  https://github.com/pirapira/tests/tree/returndatacopy_initial
+cpp-ethereum needs to include the tests as a submodule.
 
-In a `cpp-ethereum`, I specified the branch as the jsontest submodule.  https://github.com/ethereum/cpp-ethereum/pull/4076/commits/6182eabdc46acef2d8987f4d8b3b6ad18c2d4c9f
+For Travis on cpp-ethereum repo to work correctly, the tests need to be in a branch in `ethereum/tests`.  A branch in `anybody-else/tests` does not work.
 
-but that was not enough I had to
+After creating a branch in `ethereum/tests`, in `cpp-ethereum/test/jsontests`, type
 ```
-git submodule sync
-git submodule update --remote
-git add test/jsontest
-git commit
+git fetch
+git checkout your-branch
 ```
-
-I'm waiting for Travis what it does.
-
-
-A commit like this in cpp-ethereum directs Travis to run the desired test cases in a branch in `tests` repository
+and then, in `cpp-ethereum`,
 ```
-commit 43199c079af720ac4280835e9d95ae4227506d56
-Author: Yoichi Hirai <i@yoichihirai.com>
-Date:   Mon May 22 11:24:01 2017 +0200
-
-    Enable stZeroKnowledge tests on elliptic curves
-
-    from this PR https://github.com/ethereum/tests/pull/171/files
-
-diff --git a/.gitmodules b/.gitmodules
-index 107966101..490f2aa14 100644
---- a/.gitmodules
-+++ b/.gitmodules
-@@ -4,4 +4,5 @@
-        branch = develop
- [submodule "test/tests"]
-        path = test/jsontests
--       url = https://github.com/ethereum/tests.git
-+       url = https://github.com/pirapira/tests.git
-+       branch = snark_test_filled
-diff --git a/test/jsontests b/test/jsontests
-index 82e7385f2..1c45709c3 160000
---- a/test/jsontests
-+++ b/test/jsontests
-@@ -1 +1 @@
--Subproject commit 82e7385f219ba361fe98dac282fb33905ae3c1f7
-+Subproject commit 1c45709c3be4bbfd69992665df99bbf2a978bb5e
-diff --git a/test/tools/jsontests/StateTests.cpp b/test/tools/jsontests/StateTests.cpp
-index 403d962b7..9169608a7 100644
---- a/test/tools/jsontests/StateTests.cpp
-+++ b/test/tools/jsontests/StateTests.cpp
-@@ -178,6 +178,7 @@ BOOST_AUTO_TEST_CASE(stRevertTest){}
-
- //Metropolis Tests
- BOOST_AUTO_TEST_CASE(stStackTests){}
-+BOOST_AUTO_TEST_CASE(stZeroKnowledge){}
-
- //Stress Tests
- BOOST_AUTO_TEST_CASE(stAttackTest){}
+git add test/jsontests
 ```
+When you `git commit` and push the branch, and make a pull-request, Travis will run the new tests in the PR.
