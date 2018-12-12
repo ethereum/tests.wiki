@@ -1,1 +1,0 @@
-Please send ETH to: xxxxxxx
