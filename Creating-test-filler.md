@@ -1,1 +1,1 @@
-See https://github.com/ethereum/cpp-ethereum/blob/develop/doc/generating_tests.rst
+See https://ethereum-tests.readthedocs.io/en/latest/how2contribute.html
