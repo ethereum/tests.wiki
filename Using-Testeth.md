@@ -1,1 +1,1 @@
-See https://ethereum-tests.readthedocs.io/en/latest/generating-tests.html
+See https://ethereum-tests.readthedocs.io/en/latest/retesteth-tutorial.html
